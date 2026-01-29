@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Book Count="1">
+  <Sheet Name="Support" Count="69">
+    <Header>
+      <Param Name="Supporting Character" Ident="Condition" Type="PublicArray" Min="" Max="" Chg="" />
+      <Param Name="Supported Character" Ident="Pid" Type="string" Min="" Max="" Chg="" />
+      <Param Name="Experience Type ID" Ident="ExpType" Type="u8" Min="0" Max="255" Chg="" />
+    </Header>
+    <Data>
+      <Param Condition="PID_村民" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_ジャン" ExpType="1" />
+      <Param Condition="" Pid="PID_村民1" ExpType="1" />
+      <Param Condition="" Pid="PID_吉姆2" ExpType="1" />
+      <Param Condition="" Pid="PID_肖媚" ExpType="1" />
+      <Param Condition="" Pid="PID_肖梅" ExpType="1" />
+      <Param Condition="PID_村民1" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_ジャン" ExpType="1" />
+      <Param Condition="" Pid="PID_村民" ExpType="1" />
+      <Param Condition="" Pid="PID_吉姆2" ExpType="1" />
+      <Param Condition="" Pid="PID_肖媚" ExpType="1" />
+      <Param Condition="" Pid="PID_肖梅" ExpType="1" />
+      <Param Condition="PID_肖梅" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_ジャン" ExpType="1" />
+      <Param Condition="" Pid="PID_村民1" ExpType="1" />
+      <Param Condition="" Pid="PID_吉姆2" ExpType="1" />
+      <Param Condition="" Pid="PID_村民" ExpType="1" />
+      <Param Condition="" Pid="PID_肖媚" ExpType="1" />
+      <Param Condition="PID_肖媚" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_ジャン" ExpType="1" />
+      <Param Condition="" Pid="PID_村民1" ExpType="1" />
+      <Param Condition="" Pid="PID_吉姆2" ExpType="1" />
+      <Param Condition="" Pid="PID_村民" ExpType="1" />
+      <Param Condition="" Pid="PID_肖梅" ExpType="1" />
+      <Param Condition="PID_吉姆2" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_村民" ExpType="1" />
+      <Param Condition="" Pid="PID_村民1" ExpType="1" />
+      <Param Condition="" Pid="PID_ジャン" ExpType="1" />
+      <Param Condition="" Pid="PID_メリン" ExpType="1" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_アンバー" ExpType="1" />
+      <Param Condition="" Pid="PID_肖媚" ExpType="1" />
+      <Param Condition="" Pid="PID_肖梅" ExpType="1" />
+      <Param Condition="PID_肖十一" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_クロエ" ExpType="1" />
+      <Param Condition="" Pid="PID_梅伯武" ExpType="1" />
+      <Param Condition="" Pid="PID_梅玲" ExpType="1" />
+      <Param Condition="" Pid="PID_梅骁" ExpType="1" />
+      <Param Condition="PID_梅玲" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_クロエ" ExpType="1" />
+      <Param Condition="" Pid="PID_梅伯武" ExpType="1" />
+      <Param Condition="" Pid="PID_肖十一" ExpType="1" />
+      <Param Condition="" Pid="PID_梅骁" ExpType="1" />
+      <Param Condition="PID_梅伯武" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_クロエ" ExpType="1" />
+      <Param Condition="" Pid="PID_肖十一" ExpType="1" />
+      <Param Condition="" Pid="PID_梅玲" ExpType="1" />
+      <Param Condition="" Pid="PID_梅骁" ExpType="1" />
+      <Param Condition="PID_梅骁" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_クロエ" ExpType="1" />
+      <Param Condition="" Pid="PID_肖十一" ExpType="1" />
+      <Param Condition="" Pid="PID_梅伯武" ExpType="1" />
+      <Param Condition="" Pid="PID_梅玲" ExpType="1" />
+      <Param Condition="PID_艾比邪" Pid="" ExpType="" />
+      <Param Condition="" Pid="PID_ヴェイル" ExpType="1" />
+      <Param Condition="" Pid="PID_リュール" ExpType="1" />
+      <Param Condition="" Pid="PID_エル" ExpType="1" />
+      <Param Condition="" Pid="PID_ラファール" ExpType="1" />
+      <Param Condition="" Pid="PID_セレスティア" ExpType="1" />
+      <Param Condition="" Pid="PID_グレゴリー" ExpType="1" />
+      <Param Condition="" Pid="PID_マデリーン" ExpType="1" />
+    </Data>
+  </Sheet>
+</Book>
